@@ -61,6 +61,7 @@ Food:
 * Water: 
   * Tool provides info about water. Unsure if it refers to Water needed for each meal's preparation
   * Water footprint from https://waterfootprint.org/en/resources/waterstat/product-water-footprint-statistics/
+* Ingredients: currently in Polish only.
 
 ### Missing datasets
 
@@ -77,5 +78,6 @@ Datasets containing the following information would be extremely useful:
 * @ALL: agree that some more data is needed in order to answer the user stories. 
 * @PZR: Double check if water info per dish is the required amount of water needed to prepare food.
 * @PZR: Identify where every ingredient was produced (as it influences the energy and water footprint)
+* @PZR: Provide a list of ingredients with an English translation
 * @CIM: explore the fit of the Water Footprint dataset in this context
 * @CIM: visualise currently existing information
