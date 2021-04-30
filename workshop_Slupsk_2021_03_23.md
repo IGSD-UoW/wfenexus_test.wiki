@@ -4,15 +4,44 @@ Date: 23/03/2021
 
 ## Attendees:
 
-* Joanna Suchomska
-* Krzysztof Ślebioda
-* Grant Tregonning
-* Carlos Cámara
+* Krzysztof Ślebioda (Pracownia Zrównoważonego Rozwoju (PZR))
+* Joanna Suchomska (PZR)
+* Grant Tregonning (IGSD)
+* Carlos Cámara (IGSD)
 
-## Agreements:
+## Minute
+
+Grant led the workshop in which we defined a narrative answering the stakeholders' needs (related to healthy food) as well as the CI's needs (related to WFE nexus), identified a series of required datasets that would be needed to meet those needs, and, lastly, identified gaps in the current datasets.
+IGSD team briefly presented the Water footprint dataset they may be using.
 
 ## User stories
 
 * [As a parent I want my children to eat food that is good for them and for the environment](https://github.com/IGSD-UoW/wfenexus_test/issues/1)
 * [As a Headmaster, I want to be sure that my menus comply with health regulations](https://github.com/IGSD-UoW/wfenexus_test/issues/7)
 
+## Required datasets
+### Available datasets usable as they are
+
+* [x] Health: kcal, proteins, ingredients, regulations :heavy_check_mark:
+* [x] Satisfaction: rating system (parents + childrens) (already present in the tool)
+
+### Available datasets that need modifications
+
+* [ ] Dish: local producer true/false. We do not know
+* [ ] Water: 
+  * Tool provides info about water. Unsure if it refers to Water needed for each meal's preparation
+  * [ ] Water footprint from https://waterfootprint.org/en/resources/waterstat/product-water-footprint-statistics/
+
+### Desirable datasets
+
+Datasets containing the following information would be extremely useful:
+
+* Info on allergens.
+* Comments/feedback on dishes i.e. alternative suggestions (food or environmentally).
+* Water footprint:
+
+## Action points:
+
+* @ALL: agree that some more data is needed in order to answer the user stories. 
+* @PZR: Double check if water info per dish is the required amount of water needed to prepare food.
+* @CIM: explore the fit of the Water Footprint dataset in this context
