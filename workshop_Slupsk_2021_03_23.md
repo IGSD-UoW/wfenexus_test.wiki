@@ -21,20 +21,20 @@ IGSD team briefly presented the Water footprint dataset they may be using.
 
 ## Required data
 
-For children:
+"Good" for children:
 * Health: 
- * kcal :heavy_check_mark:
- * proteins
- * ingredients :heavy_check_mark:
- * allergens :heavy_check_mark:
- * regulations 
+  * kcal :heavy_check_mark:
+  * proteins
+  * ingredients :heavy_check_mark:
+  * allergens :heavy_check_mark:
+  * regulations 
 * Satisfaction: rating system :heavy_check_mark:
 
-For environment:
+"Good" for the environment:
 * Water footprint
- * Information re. where every ingredient was produced
+  * Information re. where every ingredient was produced
 * Energy footprint
- * Information re. where every ingredient was produced
+  * Information re. where every ingredient was produced
 
 ### Available datasets, usable as they are
 
