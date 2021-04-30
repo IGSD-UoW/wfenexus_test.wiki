@@ -12,7 +12,7 @@ Date: 23/03/2021
 ## Minute
 
 Grant led the workshop in which we defined a narrative answering the stakeholders' needs (related to healthy food) as well as the CI's needs (related to WFE nexus), identified a series of required datasets that would be needed to meet those needs, and, lastly, identified gaps in the current datasets.
-IGSD team briefly presented the Water footprint dataset they may be using.
+IGSD team briefly presented the [Water footprint dataset](https://waterfootprint.org/en/resources/waterstat/product-water-footprint-statistics/) they may be using.
 
 ## User stories
 
