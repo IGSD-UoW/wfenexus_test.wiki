@@ -13,5 +13,6 @@ Date: 23/03/2021
 
 ## User stories
 
-#4
+* [As a parent I want my children to eat food that is good for them and for the environment](https://github.com/IGSD-UoW/wfenexus_test/issues/1)
+* [As a Headmaster, I want to be sure that my menus comply with health regulations](https://github.com/IGSD-UoW/wfenexus_test/issues/7)
 
