@@ -75,3 +75,4 @@ Datasets containing the following information would be extremely useful:
 * @PZR: Double check if water info per dish is the required amount of water needed to prepare food.
 * @PZR: Identify where every ingredient was produced (as it influences the energy and water footprint)
 * @CIM: explore the fit of the Water Footprint dataset in this context
+* @CIM: visualise currently existing information
