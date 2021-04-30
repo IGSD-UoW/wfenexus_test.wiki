@@ -19,16 +19,38 @@ IGSD team briefly presented the Water footprint dataset they may be using.
 * [As a parent I want my children to eat food that is good for them and for the environment](https://github.com/IGSD-UoW/wfenexus_test/issues/1)
 * [As a Headmaster, I want to be sure that my menus comply with health regulations](https://github.com/IGSD-UoW/wfenexus_test/issues/7)
 
-## Required datasets
+## Required data
 
-* [x] Health: kcal, proteins, ingredients, regulations :heavy_check_mark:
-* [x] Satisfaction: rating system (parents + childrens) (already present in the tool)
-* [ ]
+For children:
+* Health: 
+ * kcal :heavy_check_mark:
+ * proteins
+ * ingredients :heavy_check_mark:
+ * allergens :heavy_check_mark:
+ * regulations 
+* Satisfaction: rating system :heavy_check_mark:
+
+For environment:
+* Water footprint
+ * Information re. where every ingredient was produced
+* Energy footprint
+ * Information re. where every ingredient was produced
 
 ### Available datasets, usable as they are
 
-* [x] Health: kcal, proteins, ingredients, regulations :heavy_check_mark:
-* [x] Satisfaction: rating system (parents + childrens) (already present in the tool)
+Agents:  
+* kindergartens' details (`kindergarten_kindergarten.csv`)
+* Producers:
+
+Food:
+
+* Satisfaction: rating system (parents + childrens) (`discharating_dishrating.csv`)
+* `dishrating_dishrating.csv`: ratings of the dishes. 
+* dish composition (`kindergartendish_composition.csv`):
+  * Variables: `id`, `weight_grams`, `from_producer`, `ingredient_id`, `kindergartendish_id`
+* Information about the dishes (`kindergartendish_kindergartendish.csv`)
+  * Variables: `id`,	`date`,	`name`,	`kindergarten_id`, `picture`,	`type`,	`waste`,	`allergens`, `calories`
+
 
 ### Available datasets that need modifications
 
@@ -51,4 +73,5 @@ Datasets containing the following information would be extremely useful:
 
 * @ALL: agree that some more data is needed in order to answer the user stories. 
 * @PZR: Double check if water info per dish is the required amount of water needed to prepare food.
+* @PZR: Identify where every ingredient was produced (as it influences the energy and water footprint)
 * @CIM: explore the fit of the Water Footprint dataset in this context
