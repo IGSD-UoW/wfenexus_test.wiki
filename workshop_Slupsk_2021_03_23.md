@@ -16,8 +16,9 @@ IGSD team briefly presented the Water footprint dataset they may be using.
 
 ## User stories
 
-* [As a parent I want my children to eat food that is good for them and for the environment](https://github.com/IGSD-UoW/wfenexus_test/issues/1)
-* [As a Headmaster, I want to be sure that my menus comply with health regulations](https://github.com/IGSD-UoW/wfenexus_test/issues/7)
+* [As a parent I want my children to eat food that is good for them](https://github.com/IGSD-UoW/wfenexus_test/issues/1)
+* As a parent I want my children to eat food that is good for the environment
+* ~[As a Headmaster, I want to be sure that my menus comply with health regulations](https://github.com/IGSD-UoW/wfenexus_test/issues/7)~
 
 ## Required data
 
