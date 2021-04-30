@@ -25,17 +25,17 @@ IGSD team briefly presented the Water footprint dataset they may be using.
 * [x] Satisfaction: rating system (parents + childrens) (already present in the tool)
 * [ ]
 
-### Available datasets usable as they are
+### Available datasets, usable as they are
 
 * [x] Health: kcal, proteins, ingredients, regulations :heavy_check_mark:
 * [x] Satisfaction: rating system (parents + childrens) (already present in the tool)
 
 ### Available datasets that need modifications
 
-* [ ] Dish: local producer true/false. We do not know
-* [ ] Water: 
+* Dish: local producer true/false. We do not know
+* Water: 
   * Tool provides info about water. Unsure if it refers to Water needed for each meal's preparation
-  * [ ] Water footprint from https://waterfootprint.org/en/resources/waterstat/product-water-footprint-statistics/
+  * Water footprint from https://waterfootprint.org/en/resources/waterstat/product-water-footprint-statistics/
 
 ### Missing datasets
 
