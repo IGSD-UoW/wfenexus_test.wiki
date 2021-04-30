@@ -20,6 +20,11 @@ IGSD team briefly presented the Water footprint dataset they may be using.
 * [As a Headmaster, I want to be sure that my menus comply with health regulations](https://github.com/IGSD-UoW/wfenexus_test/issues/7)
 
 ## Required datasets
+
+* [x] Health: kcal, proteins, ingredients, regulations :heavy_check_mark:
+* [x] Satisfaction: rating system (parents + childrens) (already present in the tool)
+* [ ]
+
 ### Available datasets usable as they are
 
 * [x] Health: kcal, proteins, ingredients, regulations :heavy_check_mark:
@@ -32,11 +37,13 @@ IGSD team briefly presented the Water footprint dataset they may be using.
   * Tool provides info about water. Unsure if it refers to Water needed for each meal's preparation
   * [ ] Water footprint from https://waterfootprint.org/en/resources/waterstat/product-water-footprint-statistics/
 
-### Desirable datasets
+### Missing datasets
 
 Datasets containing the following information would be extremely useful:
 
-* Info on allergens.
+* Food:
+ * Info on allergens.
+ * Info on regulations
 * Comments/feedback on dishes i.e. alternative suggestions (food or environmentally).
 * Water footprint:
 
